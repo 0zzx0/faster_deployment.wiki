@@ -1,1 +1,1 @@
-Welcome to the trt_demos wiki!
+Welcome to the wiki!
